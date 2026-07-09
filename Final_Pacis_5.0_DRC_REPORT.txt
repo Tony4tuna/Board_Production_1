@@ -1,0 +1,31 @@
+** Drc report for Final_Pacis_5.0.kicad_pcb **
+** Created on 2026-07-08T23:08:08-0400 **
+
+** Found 7 DRC violations **
+[lib_footprint_mismatch]: Footprint 'Inland_ESP32_DevBoard_38P_Version2' does not match copy in library 'Gcc_library'.
+    Local override; warning
+    @(134.9800 mm, 82.2800 mm): Footprint U5
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(139.0000 mm, 79.0000 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'MCP23017_Breakout_Module' does not match copy in library 'Footprint & simbols'.
+    Local override; warning
+    @(109.4950 mm, 56.9800 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(140.5000 mm, 74.5000 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(106.4600 mm, 113.0000 mm): Footprint C10
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(81.9600 mm, 112.5000 mm): Footprint C11
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(139.0000 mm, 84.5000 mm): Footprint C3
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
