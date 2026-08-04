@@ -1,0 +1,136 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "codex")
+	(generator_version "1.0")
+	(symbol "DFPlayer_Mini_MP3_TF_16P"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 13.97 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "DFPlayer_Mini_MP3_TF_16P"
+			(at 0 11.43 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Pacis_Project:DFPlayer_Mini_MP3_TF_16P_21x21mm"
+			(at 0 -15.24 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://wiki.dfrobot.com/dfr0299/"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "DFPlayer Mini / MP3-TF-16P MP3 module"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "DFPlayer_Mini_MP3_TF_16P_0_1"
+			(rectangle
+				(start -10.16 10.16)
+				(end 10.16 -10.16)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "DFPlayer_Mini_MP3_TF_16P_1_1"
+			(pin power_in line
+				(at -15.24 7.62 0)
+				(length 5.08)
+				(name "VCC" (effects (font (size 1.27 1.27))))
+				(number "VCC" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line
+				(at -15.24 5.08 0)
+				(length 5.08)
+				(name "RX" (effects (font (size 1.27 1.27))))
+				(number "RX" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at -15.24 2.54 0)
+				(length 5.08)
+				(name "TX" (effects (font (size 1.27 1.27))))
+				(number "TX" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at -15.24 0 0)
+				(length 5.08)
+				(name "DAC_R" (effects (font (size 1.27 1.27))))
+				(number "DAC_R" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at -15.24 -2.54 0)
+				(length 5.08)
+				(name "DAC_L" (effects (font (size 1.27 1.27))))
+				(number "DAC_L" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at -15.24 -5.08 0)
+				(length 5.08)
+				(name "SPK_1" (effects (font (size 1.27 1.27))))
+				(number "SPK_1" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line
+				(at -15.24 -7.62 0)
+				(length 5.08)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "GND_L" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at -15.24 -10.16 0)
+				(length 5.08)
+				(name "SPK_2" (effects (font (size 1.27 1.27))))
+				(number "SPK_2" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at 15.24 7.62 180)
+				(length 5.08)
+				(name "BUSY" (effects (font (size 1.27 1.27))))
+				(number "BUSY" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line
+				(at 15.24 5.08 180)
+				(length 5.08)
+				(name "USB-" (effects (font (size 1.27 1.27))))
+				(number "USB-" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line
+				(at 15.24 2.54 180)
+				(length 5.08)
+				(name "USB+" (effects (font (size 1.27 1.27))))
+				(number "USB+" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line
+				(at 15.24 0 180)
+				(length 5.08)
+				(name "ADKEY_2" (effects (font (size 1.27 1.27))))
+				(number "ADKEY_2" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line
+				(at 15.24 -2.54 180)
+				(length 5.08)
+				(name "ADKEY_1" (effects (font (size 1.27 1.27))))
+				(number "ADKEY_1" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line
+				(at 15.24 -5.08 180)
+				(length 5.08)
+				(name "IO_2" (effects (font (size 1.27 1.27))))
+				(number "IO_2" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line
+				(at 15.24 -7.62 180)
+				(length 5.08)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "GND_R" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line
+				(at 15.24 -10.16 180)
+				(length 5.08)
+				(name "IO_1" (effects (font (size 1.27 1.27))))
+				(number "IO_1" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+)

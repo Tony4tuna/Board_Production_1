@@ -1,18 +1,20 @@
-# Board Production 1
+# PACIS Main Controller
 
-Production record for `Final_Pacis_5.0`.
+The live KiCad project is `Final_Pacis_5.0.kicad_pro`.
 
-## Manufacturing package
+## Current files
 
-- Quote/production ZIP: `Final_Pacis_5.0_PRODUCTION_Gerbers.zip`
-- Expanded Gerbers and drill files: `Production_Gerbers_Final_Pacis_5_0/`
-- DRC report: `Final_Pacis_5.0_DRC_REPORT.txt`
-
-## KiCad source
-
-- Project: `Final_Pacis_5.0.kicad_pro`
 - Schematic: `Final_Pacis_5.0.kicad_sch`
 - PCB: `Final_Pacis_5.0.kicad_pcb`
+- BOM: `Final_Pacis_5.0.csv`
+- DRC report: `Final_Pacis_5.0_DRC_REPORT.txt`
 - Project footprint library: `Pacis_Project.pretty/`
 
-Last production check: routed board with 0 unconnected pads and 0 schematic parity issues.
+## Manufacturing
+
+- Latest PCBWay package: `Current_Manufacturing/`
+- Older Gerber exports: `Archive/Old_Manufacturing_Exports/`
+- Incomplete experiments: `Archive/Incomplete_Experiments/`
+- Home-fabrication version: `HOME_PROJECT_DO_NOT_MIX/`
+
+Do not send files from `Archive` to fabrication.
