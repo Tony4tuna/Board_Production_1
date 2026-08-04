@@ -1,0 +1,1132 @@
+2026-07-12 01:28:46.632 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-12 01:28:47.857 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_dfplayer_route.dsn'...
+2026-07-12 01:28:48.147 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-12 01:28:54.394 [Thread-23] INFO  Starting auto-routing...
+2026-07-12 01:29:02.577 [Thread-23] WARN  There were only 2.00 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-12 01:29:07.934 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.interactive.InteractiveActionThread.addListener(app.freerouting.interactive.ThreadActionListener)" because "thread" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.interactive.InteractiveActionThread.addListener(app.freerouting.interactive.ThreadActionListener)" because "thread" is null
+	at app.freerouting.gui.BoardToolbar.lambda$new$6(BoardToolbar.java:117) ~[freerouting-1.9.0.jar:unspecified]
+	at javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972) ~[?:?]
+	at javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313) ~[?:?]
+	at javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405) ~[?:?]
+	at javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262) ~[?:?]
+	at javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279) ~[?:?]
+	at java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:297) ~[?:?]
+	at java.awt.Component.processMouseEvent(Component.java:6626) ~[?:?]
+	at javax.swing.JComponent.processMouseEvent(JComponent.java:3389) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6391) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-12 01:29:08.871 [Thread-23] WARN  There were only 2.00 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-12 01:29:15.132 [Thread-23] WARN  There were only 2.00 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-12 01:29:20.476 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.interactive.InteractiveActionThread.addListener(app.freerouting.interactive.ThreadActionListener)" because "thread" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.interactive.InteractiveActionThread.addListener(app.freerouting.interactive.ThreadActionListener)" because "thread" is null
+	at app.freerouting.gui.BoardToolbar.lambda$new$6(BoardToolbar.java:117) ~[freerouting-1.9.0.jar:unspecified]
+	at javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972) ~[?:?]
+	at javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313) ~[?:?]
+	at javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405) ~[?:?]
+	at javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262) ~[?:?]
+	at javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279) ~[?:?]
+	at java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:297) ~[?:?]
+	at java.awt.Component.processMouseEvent(Component.java:6626) ~[?:?]
+	at javax.swing.JComponent.processMouseEvent(JComponent.java:3389) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6391) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-12 01:29:21.280 [Thread-23] WARN  There were only 2.00 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-12 01:29:25.976 [Thread-23] INFO  Auto-routing was completed in 31.58 seconds.
+2026-07-12 01:29:26.089 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-12 01:29:26.392 [Thread-23] INFO  Route optimization was completed in 0.30 seconds.
+2026-07-12 01:29:26.402 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_dfplayer_route.ses'...
+2026-07-21 18:42:51.839 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 18:42:53.074 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_esp32_real_pinmap.dsn'...
+2026-07-21 18:42:53.422 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 18:43:02.331 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 18:43:07.334 [Thread-23] WARN  There were only 7.60 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:09.611 [Thread-23] WARN  There were only 6.22 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:11.915 [Thread-23] WARN  There were only 6.00 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:14.330 [Thread-23] WARN  There were only 6.00 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:16.742 [Thread-23] WARN  There were only 6.00 changes in the last 100 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:19.016 [Thread-23] WARN  There were only 6.00 changes in the last 120 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:21.089 [Thread-23] WARN  There were only 6.00 changes in the last 140 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:23.144 [Thread-23] WARN  There were only 6.00 changes in the last 160 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:25.418 [Thread-23] WARN  There were only 6.00 changes in the last 180 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:27.500 [Thread-23] WARN  There were only 6.00 changes in the last 200 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:43:27.500 [Thread-23] WARN  There was so little change during the recent passes that autorouter will be stopped now.
+2026-07-21 18:43:27.500 [Thread-23] INFO  Auto-routing was completed in 25.17 seconds.
+2026-07-21 18:43:27.610 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 18:44:19.572 [Thread-23] INFO  Route optimization was completed in 51.96 seconds and it improved the design by ~48.85%.
+2026-07-21 18:44:19.585 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_esp32_real_pinmap.ses'...
+2026-07-21 18:52:54.099 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 18:52:54.222 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 18:52:55.259 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_candidate.dsn'...
+2026-07-21 18:52:55.599 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 18:53:01.776 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 18:53:02.923 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 18:53:05.784 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 18:53:56.041 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 18:53:59.643 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 18:56:41.419 [Thread-23] WARN  There were only 19.80 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 18:57:11.556 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 18:57:11.645 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 18:57:13.169 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 18:57:35.941 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 18:57:36.039 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 18:57:37.107 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_candidate.dsn'...
+2026-07-21 18:57:37.357 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 18:57:46.955 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:07:45.276 [Thread-23] WARN  There were only 19.80 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 19:08:02.819 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:08:02.921 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:08:03.969 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_candidate.dsn'...
+2026-07-21 19:08:04.294 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:08:13.896 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:08:45.134 [Thread-23] INFO  Auto-routing was completed in 31.23 seconds.
+2026-07-21 19:08:45.250 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:08:47.582 [Thread-23] INFO  Route optimization was completed in 2.33 seconds.
+2026-07-21 19:08:47.592 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_quick.ses'...
+2026-07-21 19:08:53.585 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:08:53.690 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:08:54.717 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_candidate.dsn'...
+2026-07-21 19:08:55.032 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:09:04.010 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:17:19.701 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:17:19.823 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:17:20.871 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_patched.dsn'...
+2026-07-21 19:17:21.185 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:17:30.920 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:17:53.142 [Thread-23] INFO  Auto-routing was completed in 22.22 seconds.
+2026-07-21 19:17:53.245 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:17:55.929 [Thread-23] INFO  Route optimization was completed in 2.68 seconds.
+2026-07-21 19:17:55.950 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_quick.ses'...
+2026-07-21 19:18:57.954 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:18:58.060 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:18:59.098 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_patched.dsn'...
+2026-07-21 19:18:59.404 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:19:04.715 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:19:29.409 [Thread-23] INFO  Auto-routing was completed in 24.69 seconds.
+2026-07-21 19:19:29.519 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:19:32.315 [Thread-23] INFO  Route optimization was completed in 2.79 seconds.
+2026-07-21 19:19:32.324 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_6pass.ses'...
+2026-07-21 19:19:56.897 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:19:56.998 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:19:58.051 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_patched.dsn'...
+2026-07-21 19:19:58.260 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:20:19.660 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:20:47.896 [Thread-23] INFO  Auto-routing was completed in 28.24 seconds.
+2026-07-21 19:20:48.011 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:20:51.128 [Thread-23] INFO  Route optimization was completed in 3.12 seconds.
+2026-07-21 19:20:51.135 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_7pass.ses'...
+2026-07-21 19:21:18.765 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:21:18.864 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:21:19.920 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_patched.dsn'...
+2026-07-21 19:21:20.226 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:21:41.466 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:22:10.121 [Thread-23] INFO  Auto-routing was completed in 28.66 seconds.
+2026-07-21 19:22:10.232 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:22:13.098 [Thread-23] INFO  Route optimization was completed in 2.87 seconds.
+2026-07-21 19:22:13.106 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_90x145_tuned_8pass.ses'...
+2026-07-21 19:25:46.302 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:25:46.391 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:25:47.459 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_patched.dsn'...
+2026-07-21 19:25:47.719 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:26:09.114 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:26:24.786 [Thread-23] INFO  Auto-routing was completed in 15.67 seconds.
+2026-07-21 19:26:24.899 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:26:27.452 [Thread-23] INFO  Route optimization was completed in 2.55 seconds.
+2026-07-21 19:26:27.463 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_8pass.ses'...
+2026-07-21 19:27:50.605 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:27:50.692 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:27:51.724 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_patched.dsn'...
+2026-07-21 19:27:52.035 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:28:13.297 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:28:30.578 [Thread-23] INFO  Auto-routing was completed in 17.28 seconds.
+2026-07-21 19:28:30.682 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:28:33.335 [Thread-23] INFO  Route optimization was completed in 2.65 seconds.
+2026-07-21 19:28:33.352 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_12pass.ses'...
+2026-07-21 19:30:45.531 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:30:45.626 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:30:46.674 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_inboard_patched.dsn'...
+2026-07-21 19:30:47.008 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:31:08.304 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:31:31.372 [Thread-23] INFO  Auto-routing was completed in 23.06 seconds.
+2026-07-21 19:31:31.483 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:31:34.100 [Thread-23] INFO  Route optimization was completed in 2.62 seconds.
+2026-07-21 19:31:34.107 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_inboard_12pass.ses'...
+2026-07-21 19:32:11.423 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:32:11.513 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:32:12.567 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_left56_patched.dsn'...
+2026-07-21 19:32:12.859 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:32:34.173 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:32:57.134 [Thread-23] INFO  Auto-routing was completed in 22.96 seconds.
+2026-07-21 19:32:57.241 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:33:01.275 [Thread-23] INFO  Route optimization was completed in 4.03 seconds and it improved the design by ~0.26%.
+2026-07-21 19:33:01.281 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_left56_12pass.ses'...
+2026-07-21 19:33:21.296 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:33:21.407 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:33:22.443 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_left56_patched.dsn'...
+2026-07-21 19:33:22.814 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:33:44.060 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:34:12.746 [Thread-23] INFO  Auto-routing was completed in 28.68 seconds.
+2026-07-21 19:34:12.859 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:36:51.178 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:36:51.293 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:36:52.342 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_left56_w300.dsn'...
+2026-07-21 19:36:52.672 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:37:13.941 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:37:25.231 [Thread-23] INFO  Auto-routing was completed in 11.29 seconds.
+2026-07-21 19:37:25.345 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:38:49.661 [Thread-23] INFO  Route optimization was completed in 1 minute(s) 24.31 seconds and it improved the design by ~51.02%.
+2026-07-21 19:38:49.681 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_155x90_left56_w300_12pass.ses'...
+2026-07-21 19:52:32.943 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:52:33.047 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:52:34.090 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_160x90_esp32_bottom_w300.dsn'...
+2026-07-21 19:52:34.405 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:52:55.701 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:53:11.601 [Thread-23] INFO  Auto-routing was completed in 15.90 seconds.
+2026-07-21 19:53:11.717 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 19:54:37.641 [Thread-23] INFO  Route optimization was completed in 1 minute(s) 25.92 seconds and it improved the design by ~51.37%.
+2026-07-21 19:54:37.660 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_160x90_esp32_bottom_w300_12pass.ses'...
+2026-07-21 19:55:52.451 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 19:55:52.556 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 19:55:53.608 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_160x90_esp32_bottom_w300_inset_edge.dsn'...
+2026-07-21 19:55:53.983 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 19:55:56.880 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 19:56:14.802 [Thread-23] INFO  Auto-routing was completed in 17.92 seconds.
+2026-07-21 19:56:14.917 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 20:07:16.303 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 20:07:16.410 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 20:07:17.449 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_160x90_esp32_mirror_u4_mirror_w300.dsn'...
+2026-07-21 20:07:17.792 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 20:07:39.158 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 20:07:51.981 [Thread-23] INFO  Auto-routing was completed in 12.82 seconds.
+2026-07-21 20:07:52.087 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 20:09:48.287 [Thread-23] INFO  Route optimization was completed in 1 minute(s) 56.20 seconds and it improved the design by ~51.30%.
+2026-07-21 20:09:48.310 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_160x90_esp32_mirror_u4_mirror_w300_12pass.ses'...
+2026-07-21 21:14:02.098 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:14:02.219 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:14:03.265 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_381_u4.dsn'...
+2026-07-21 21:14:03.481 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:14:25.342 [Thread-22] INFO  Starting auto-routing...
+2026-07-21 21:14:25.837 [Thread-22] INFO  Auto-routing was completed in 0.49 seconds.
+2026-07-21 21:14:25.946 [Thread-22] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:14:26.609 [Thread-22] INFO  Route optimization was completed in 0.66 seconds and it improved the design by ~0.04%.
+2026-07-21 21:14:26.622 [Thread-22] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_381_u4.ses'...
+2026-07-21 21:21:09.790 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:21:09.928 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:21:10.982 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_381_max3485_clean.dsn'...
+2026-07-21 21:21:11.343 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:21:15.710 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 21:21:37.113 [Thread-23] INFO  Auto-routing was completed in 21.40 seconds.
+2026-07-21 21:21:37.229 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:21:39.582 [Thread-23] INFO  Route optimization was completed in 2.35 seconds.
+2026-07-21 21:21:39.587 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_381_max3485_clean.ses'...
+2026-07-21 21:22:43.680 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:22:43.799 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:22:45.163 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:23:55.440 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:23:55.558 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:23:56.615 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_6missing_retry.dsn'...
+2026-07-21 21:23:56.955 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:24:01.502 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 21:24:02.851 [Thread-23] INFO  Auto-routing was completed in 1.35 seconds.
+2026-07-21 21:24:02.955 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:24:02.962 [Thread-23] INFO  Route optimization was completed in 0.01 seconds.
+2026-07-21 21:24:02.979 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_6missing_retry.ses'...
+2026-07-21 21:43:49.418 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:43:49.646 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:43:50.696 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u4_14p6_reroute.dsn'...
+2026-07-21 21:43:51.089 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:44:12.627 [Thread-22] INFO  Starting auto-routing...
+2026-07-21 21:45:45.872 [Thread-22] INFO  Auto-routing was completed in 1 minute(s) 33.24 seconds.
+2026-07-21 21:45:45.985 [Thread-22] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:45:45.990 [Thread-22] INFO  Route optimization was completed in 0.00 seconds.
+2026-07-21 21:45:46.000 [Thread-22] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u4_14p6_reroute.ses'...
+2026-07-21 21:47:52.220 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:47:52.346 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:47:53.389 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u4_14p6_reroute_025.dsn'...
+2026-07-21 21:47:53.647 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:48:00.143 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 21:48:23.088 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 21:48:26.207 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 21:49:19.461 [AWT-EventQueue-0] ERROR Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.FloatPoint.rotate(double, app.freerouting.geometry.planar.FloatPoint)" because "p_point" is null
+	at app.freerouting.boardgraphics.CoordinateTransform.board_to_screen(CoordinateTransform.java:82) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.InteractiveState.mouse_wheel_moved(InteractiveState.java:90) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.interactive.BoardHandling.mouse_wheel_moved(BoardHandling.java:721) ~[freerouting-1.9.0.jar:unspecified]
+	at app.freerouting.gui.BoardPanel.lambda$default_init$0(BoardPanel.java:123) ~[freerouting-1.9.0.jar:unspecified]
+	at java.awt.Component.processMouseWheelEvent(Component.java:6714) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6398) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.awt.LightweightDispatcher.processMouseEvent(Container.java:4604) ~[?:?]
+	at java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-07-21 21:50:54.702 [Thread-23] INFO  Auto-routing was completed in 2 minute(s) 54.56 seconds.
+2026-07-21 21:50:54.815 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:50:57.630 [Thread-23] INFO  Route optimization was completed in 2.81 seconds.
+2026-07-21 21:50:57.642 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u4_14p6_reroute_025.ses'...
+2026-07-21 21:57:48.153 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:57:48.294 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:57:49.330 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_01_130p5_98p0.dsn'...
+2026-07-21 21:57:49.716 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:57:54.010 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 21:58:06.293 [Thread-23] WARN  There were only 17.00 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 21:58:11.696 [Thread-23] WARN  There were only 11.35 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 21:58:16.553 [Thread-23] WARN  There were only 10.25 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 21:58:21.295 [Thread-23] WARN  There were only 10.04 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 21:58:24.840 [Thread-23] INFO  Auto-routing was completed in 30.83 seconds.
+2026-07-21 21:58:24.955 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:58:27.390 [Thread-23] INFO  Route optimization was completed in 2.43 seconds.
+2026-07-21 21:58:27.396 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_01_130p5_98p0.ses'...
+2026-07-21 21:58:31.279 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 21:58:31.416 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 21:58:32.467 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_02_130p5_96p0.dsn'...
+2026-07-21 21:58:32.784 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 21:58:37.611 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 21:58:49.406 [Thread-23] INFO  Auto-routing was completed in 11.79 seconds.
+2026-07-21 21:58:49.511 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 21:59:58.398 [Thread-23] INFO  Route optimization was completed in 1 minute(s) 8.89 seconds and it improved the design by ~50.33%.
+2026-07-21 21:59:58.418 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_02_130p5_96p0.ses'...
+2026-07-21 22:00:02.950 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:00:03.114 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:00:04.154 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_03_130p5_94p0.dsn'...
+2026-07-21 22:00:04.483 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:00:08.819 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:00:24.581 [Thread-23] INFO  Auto-routing was completed in 15.76 seconds.
+2026-07-21 22:00:24.688 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:01:19.953 [Thread-23] INFO  Route optimization was completed in 55.26 seconds and it improved the design by ~50.73%.
+2026-07-21 22:01:19.968 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_03_130p5_94p0.ses'...
+2026-07-21 22:01:24.372 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:01:24.520 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:01:25.565 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_04_130p5_100p0.dsn'...
+2026-07-21 22:01:25.940 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:01:48.164 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:02:03.817 [Thread-23] INFO  Auto-routing was completed in 15.65 seconds.
+2026-07-21 22:02:03.924 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:02:48.937 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:02:49.138 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:02:50.195 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials_rules\u2_130p5_96_rules.dsn'...
+2026-07-21 22:02:50.654 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:02:54.688 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:03:24.755 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:03:24.982 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:03:26.044 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_05_133p0_98p0.dsn'...
+2026-07-21 22:03:26.449 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:03:31.962 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:03:49.977 [Thread-23] WARN  There were only 16.95 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:03:52.716 [Thread-23] WARN  There were only 11.05 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:03:54.745 [Thread-23] WARN  There were only 9.47 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:03:56.919 [Thread-23] WARN  There were only 9.05 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:03:58.388 [Thread-23] INFO  Auto-routing was completed in 26.42 seconds.
+2026-07-21 22:03:58.495 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:04:02.046 [Thread-23] INFO  Route optimization was completed in 3.55 seconds.
+2026-07-21 22:04:02.055 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_05_133p0_98p0.ses'...
+2026-07-21 22:04:05.432 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:04:05.616 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:04:06.674 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_06_134p0_98p0.dsn'...
+2026-07-21 22:04:07.088 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:04:12.468 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:04:28.528 [Thread-23] WARN  There were only 12.55 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:04:31.242 [Thread-23] WARN  There were only 7.50 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:04:33.364 [Thread-23] WARN  There were only 6.52 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:04:35.415 [Thread-23] WARN  There were only 6.09 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:04:36.874 [Thread-23] INFO  Auto-routing was completed in 24.40 seconds.
+2026-07-21 22:04:36.988 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:04:40.375 [Thread-23] INFO  Route optimization was completed in 3.38 seconds.
+2026-07-21 22:04:40.393 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_06_134p0_98p0.ses'...
+2026-07-21 22:04:45.897 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:04:46.113 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:04:47.161 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_07_136p0_98p0.dsn'...
+2026-07-21 22:04:47.599 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:05:06.700 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:05:21.233 [Thread-23] INFO  Auto-routing was completed in 14.53 seconds.
+2026-07-21 22:05:21.351 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:06:11.952 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:06:12.092 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:06:13.165 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_width_trials\u2_96_w300_c300.dsn'...
+2026-07-21 22:06:13.805 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:06:19.301 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:06:45.596 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:06:45.896 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:06:46.093 [Thread-23] INFO  Auto-routing was completed in 26.79 seconds.
+2026-07-21 22:06:46.205 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:06:46.970 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_08_128p0_98p0.dsn'...
+2026-07-21 22:06:47.848 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:06:52.512 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:07:16.612 [Thread-23] WARN  There were only 15.05 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:07:23.418 [Thread-23] WARN  There were only 7.97 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:07:29.435 [Thread-23] WARN  There were only 6.53 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:07:35.404 [Thread-23] WARN  There were only 6.12 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:07:40.158 [Thread-23] INFO  Auto-routing was completed in 47.65 seconds.
+2026-07-21 22:07:40.272 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:07:43.856 [Thread-23] INFO  Route optimization was completed in 3.58 seconds.
+2026-07-21 22:07:43.870 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_08_128p0_98p0.ses'...
+2026-07-21 22:07:47.143 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:07:47.340 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:07:48.412 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_09_126p0_98p0.dsn'...
+2026-07-21 22:07:48.884 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:07:53.710 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:08:13.968 [Thread-23] WARN  There were only 14.10 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:08:15.543 [Thread-23] WARN  There were only 7.15 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:08:17.084 [Thread-23] WARN  There were only 5.13 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:08:18.312 [Thread-23] WARN  There were only 4.42 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:08:19.150 [Thread-23] INFO  Auto-routing was completed in 25.44 seconds.
+2026-07-21 22:08:19.254 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:08:23.001 [Thread-23] INFO  Route optimization was completed in 3.75 seconds.
+2026-07-21 22:08:23.017 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_09_126p0_98p0.ses'...
+2026-07-21 22:08:26.135 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:08:26.318 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:08:27.369 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_10_124p0_98p0.dsn'...
+2026-07-21 22:08:27.739 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:08:32.636 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:08:43.362 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:08:43.630 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:08:44.729 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_width_trials\u2_96_w250_c300.dsn'...
+2026-07-21 22:08:45.698 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:08:50.648 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:08:52.276 [Thread-23] INFO  Auto-routing was completed in 19.64 seconds.
+2026-07-21 22:08:52.392 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:09:22.342 [Thread-23] INFO  Auto-routing was completed in 31.69 seconds.
+2026-07-21 22:09:22.448 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:10:26.434 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:10:26.642 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:10:27.712 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_11_133p0_96p0.dsn'...
+2026-07-21 22:10:28.158 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:10:31.929 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:10:53.453 [Thread-23] INFO  Auto-routing was completed in 21.52 seconds.
+2026-07-21 22:10:53.564 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:11:12.541 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:11:12.746 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:11:13.807 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_width_trials\u2_96_w200_c300.dsn'...
+2026-07-21 22:11:14.263 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:11:20.599 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:11:35.911 [Thread-23] INFO  Auto-routing was completed in 15.31 seconds.
+2026-07-21 22:11:36.016 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:12:26.516 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:12:26.698 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:12:27.783 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_12_136p0_96p0.dsn'...
+2026-07-21 22:12:28.219 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:12:31.870 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:12:47.739 [Thread-23] INFO  Auto-routing was completed in 15.87 seconds.
+2026-07-21 22:12:47.852 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:13:08.118 [Thread-23] INFO  Route optimization was completed in 1 minute(s) 32.10 seconds and it improved the design by ~50.57%.
+2026-07-21 22:13:08.137 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_width_trials\u2_96_w200_c300.ses'...
+2026-07-21 22:14:26.984 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:14:27.202 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:14:28.247 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_13_124p0_96p0.dsn'...
+2026-07-21 22:14:28.631 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:14:51.241 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:15:07.035 [Thread-23] INFO  Auto-routing was completed in 15.79 seconds.
+2026-07-21 22:15:07.149 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:16:26.653 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:16:26.799 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:16:27.856 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_14_130p5_112p0.dsn'...
+2026-07-21 22:16:28.230 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:16:32.824 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:16:51.175 [Thread-23] WARN  There were only 16.50 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:16:54.330 [Thread-23] WARN  There were only 8.15 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:16:57.264 [Thread-23] WARN  There were only 5.63 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:17:00.051 [Thread-23] WARN  There were only 4.89 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:17:01.982 [Thread-23] INFO  Auto-routing was completed in 29.16 seconds.
+2026-07-21 22:17:02.091 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:17:05.569 [Thread-23] INFO  Route optimization was completed in 3.48 seconds.
+2026-07-21 22:17:05.578 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_14_130p5_112p0.ses'...
+2026-07-21 22:17:08.422 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:17:08.575 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:17:09.638 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_15_133p0_112p0.dsn'...
+2026-07-21 22:17:10.050 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:17:13.281 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:17:29.050 [Thread-23] WARN  There were only 13.90 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:17:30.074 [Thread-23] WARN  There were only 6.65 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:17:30.960 [Thread-23] WARN  There were only 4.80 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:17:31.914 [Thread-23] WARN  There were only 4.29 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:17:32.644 [Thread-23] INFO  Auto-routing was completed in 19.36 seconds.
+2026-07-21 22:17:32.746 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:17:35.662 [Thread-23] INFO  Route optimization was completed in 2.91 seconds.
+2026-07-21 22:17:35.674 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_15_133p0_112p0.ses'...
+2026-07-21 22:17:38.587 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:17:38.767 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:17:39.805 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_16_136p0_112p0.dsn'...
+2026-07-21 22:17:40.167 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:17:42.985 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:17:43.209 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:17:43.821 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:17:44.325 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172\pacis_172.dsn'...
+2026-07-21 22:17:45.397 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:18:06.177 [Thread-23] WARN  There were only 12.35 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:18:07.612 [Thread-23] WARN  There were only 6.10 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:18:08.842 [Thread-23] WARN  There were only 4.82 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:18:10.009 [Thread-23] WARN  There were only 4.06 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:18:10.624 [Thread-23] INFO  Auto-routing was completed in 26.79 seconds.
+2026-07-21 22:18:10.742 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:18:13.652 [Thread-22] INFO  Starting auto-routing...
+2026-07-21 22:18:14.501 [Thread-23] INFO  Route optimization was completed in 3.75 seconds.
+2026-07-21 22:18:14.525 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_u2_trials\trial_16_136p0_112p0.ses'...
+2026-07-21 22:18:34.432 [Thread-22] INFO  Auto-routing was completed in 20.78 seconds.
+2026-07-21 22:18:34.549 [Thread-22] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:18:34.549 [Thread-22] INFO  Route optimization was completed in 0.00 seconds.
+2026-07-21 22:18:34.585 [Thread-22] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172\pacis_172.ses'...
+2026-07-21 22:20:05.792 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:20:06.033 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:20:07.090 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172_widths\w150_c300.dsn'...
+2026-07-21 22:20:07.435 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:20:28.307 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:20:38.139 [Thread-23] INFO  Auto-routing was completed in 9.83 seconds.
+2026-07-21 22:20:38.248 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:23:43.849 [Thread-23] INFO  Route optimization was completed in 3 minute(s) 5.60 seconds and it improved the design by ~50.27%.
+2026-07-21 22:23:43.861 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172_widths\w150_c300.ses'...
+2026-07-21 22:23:46.576 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:23:46.671 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:23:47.700 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172_widths\w125_c300.dsn'...
+2026-07-21 22:23:48.289 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:24:09.306 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:24:18.845 [Thread-23] INFO  Auto-routing was completed in 9.54 seconds.
+2026-07-21 22:24:18.957 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:24:47.082 [Thread-23] INFO  Route optimization was completed in 28.12 seconds and it improved the design by ~50.28%.
+2026-07-21 22:24:47.090 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172_widths\w125_c300.ses'...
+2026-07-21 22:24:50.133 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:24:50.237 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:24:51.272 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172_widths\w100_c300.dsn'...
+2026-07-21 22:24:51.646 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:25:04.112 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:25:14.875 [Thread-23] INFO  Auto-routing was completed in 10.76 seconds.
+2026-07-21 22:25:14.991 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:25:51.551 [Thread-23] INFO  Route optimization was completed in 36.56 seconds and it improved the design by ~50.95%.
+2026-07-21 22:25:51.563 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_172_widths\w100_c300.ses'...
+2026-07-21 22:26:59.035 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:26:59.235 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:27:00.276 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_176_widths\w200_c300.dsn'...
+2026-07-21 22:27:01.699 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:27:03.197 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:27:09.821 [Thread-23] INFO  Auto-routing was completed in 6.62 seconds.
+2026-07-21 22:27:09.936 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:27:41.413 [Thread-23] INFO  Route optimization was completed in 31.48 seconds and it improved the design by ~50.76%.
+2026-07-21 22:27:41.437 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_176_widths\w200_c300.ses'...
+2026-07-21 22:29:18.328 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:29:18.507 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:29:19.629 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_162\w200_c300.dsn'...
+2026-07-21 22:29:20.103 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:29:23.762 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:29:28.087 [Thread-23] INFO  Auto-routing was completed in 4.32 seconds.
+2026-07-21 22:29:28.191 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:29:28.193 [Thread-23] INFO  Route optimization was completed in 0.00 seconds.
+2026-07-21 22:29:28.207 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_162\w200_c300.ses'...
+2026-07-21 22:29:59.873 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:30:00.072 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:30:01.122 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_162_widths\w175_c300.dsn'...
+2026-07-21 22:30:01.495 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:30:05.618 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:30:14.827 [Thread-23] INFO  Auto-routing was completed in 9.21 seconds.
+2026-07-21 22:30:14.937 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:30:45.846 [Thread-23] INFO  Route optimization was completed in 30.91 seconds and it improved the design by ~50.11%.
+2026-07-21 22:30:45.859 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_162_widths\w175_c300.ses'...
+2026-07-21 22:32:54.933 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:32:55.104 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:32:56.136 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w200_c300.dsn'...
+2026-07-21 22:32:56.394 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:33:00.243 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:33:07.944 [Thread-23] WARN  There were only 14.30 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:08.744 [Thread-23] WARN  There were only 5.88 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:09.539 [Thread-23] WARN  There were only 3.45 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:10.259 [Thread-23] WARN  There were only 2.84 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:10.934 [Thread-23] INFO  Auto-routing was completed in 10.69 seconds.
+2026-07-21 22:33:11.050 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:33:13.836 [Thread-23] INFO  Route optimization was completed in 2.78 seconds.
+2026-07-21 22:33:13.841 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w200_c300.ses'...
+2026-07-21 22:33:16.674 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:33:16.776 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:33:17.835 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w175_c300.dsn'...
+2026-07-21 22:33:19.355 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:33:40.244 [Thread-22] INFO  Starting auto-routing...
+2026-07-21 22:33:49.030 [Thread-22] WARN  There were only 15.95 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:49.995 [Thread-22] WARN  There were only 7.20 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:50.879 [Thread-22] WARN  There were only 4.12 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:51.762 [Thread-22] WARN  There were only 3.19 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:33:52.383 [Thread-22] INFO  Auto-routing was completed in 12.13 seconds.
+2026-07-21 22:33:52.496 [Thread-22] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:33:55.980 [Thread-22] INFO  Route optimization was completed in 3.48 seconds.
+2026-07-21 22:33:55.991 [Thread-22] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w175_c300.ses'...
+2026-07-21 22:33:58.673 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:33:58.773 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:33:59.828 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w150_c300.dsn'...
+2026-07-21 22:34:00.121 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:34:06.667 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:34:17.803 [Thread-23] WARN  There were only 16.65 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:34:17.862 [Thread-23] INFO  Auto-routing was completed in 11.19 seconds.
+2026-07-21 22:34:17.969 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:34:21.573 [Thread-23] INFO  Route optimization was completed in 3.60 seconds.
+2026-07-21 22:34:21.580 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w150_c300.ses'...
+2026-07-21 22:34:24.990 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:34:25.116 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:34:26.163 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w125_c300.dsn'...
+2026-07-21 22:34:26.411 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:34:30.458 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:34:42.060 [Thread-23] WARN  There were only 17.05 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:34:44.377 [Thread-23] WARN  There were only 8.28 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:34:46.736 [Thread-23] WARN  There were only 5.72 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:34:46.796 [Thread-23] INFO  Auto-routing was completed in 16.34 seconds.
+2026-07-21 22:34:46.904 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:34:46.911 [Thread-23] INFO  Route optimization was completed in 0.01 seconds.
+2026-07-21 22:34:46.928 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route\w125_c300.ses'...
+2026-07-21 22:35:37.456 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:35:37.581 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:35:38.649 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w200_c300.dsn'...
+2026-07-21 22:35:38.974 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:35:43.527 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:35:50.617 [Thread-23] INFO  Auto-routing was completed in 7.09 seconds.
+2026-07-21 22:35:50.728 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:36:41.627 [Thread-23] INFO  Route optimization was completed in 50.90 seconds and it improved the design by ~50.62%.
+2026-07-21 22:36:41.646 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w200_c300.ses'...
+2026-07-21 22:36:45.430 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:36:45.588 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:36:46.626 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w175_c300.dsn'...
+2026-07-21 22:36:46.948 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:36:50.948 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:37:00.924 [Thread-23] INFO  Auto-routing was completed in 9.98 seconds.
+2026-07-21 22:37:01.029 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:37:47.561 [Thread-23] INFO  Route optimization was completed in 46.53 seconds and it improved the design by ~50.43%.
+2026-07-21 22:37:47.569 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w175_c300.ses'...
+2026-07-21 22:37:51.737 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:37:51.867 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:37:52.917 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w150_c300.dsn'...
+2026-07-21 22:37:53.248 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:37:57.399 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:38:09.232 [Thread-23] WARN  There were only 13.10 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:38:10.632 [Thread-23] WARN  There were only 6.47 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:38:11.849 [Thread-23] WARN  There were only 4.90 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:38:13.034 [Thread-23] WARN  There were only 4.31 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:38:13.933 [Thread-23] INFO  Auto-routing was completed in 16.53 seconds.
+2026-07-21 22:38:14.048 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:38:16.612 [Thread-23] INFO  Route optimization was completed in 2.56 seconds.
+2026-07-21 22:38:16.620 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w150_c300.ses'...
+2026-07-21 22:38:20.658 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:38:20.794 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:38:21.844 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w125_c300.dsn'...
+2026-07-21 22:38:22.186 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:38:32.819 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:38:46.209 [Thread-23] INFO  Auto-routing was completed in 13.39 seconds.
+2026-07-21 22:38:46.325 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:39:25.702 [Thread-23] INFO  Route optimization was completed in 39.38 seconds and it improved the design by ~50.43%.
+2026-07-21 22:39:25.719 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route2\w125_c300.ses'...
+2026-07-21 22:41:10.035 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:41:10.164 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:41:11.200 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w200_c300.dsn'...
+2026-07-21 22:41:12.578 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:41:15.346 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:41:22.920 [Thread-23] INFO  Auto-routing was completed in 7.57 seconds.
+2026-07-21 22:41:23.032 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:42:33.620 [Thread-23] INFO  Route optimization was completed in 1 minute(s) 10.58 seconds and it improved the design by ~50.30%.
+2026-07-21 22:42:33.642 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w200_c300.ses'...
+2026-07-21 22:42:37.212 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:42:37.341 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:42:38.404 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w175_c300.dsn'...
+2026-07-21 22:42:38.707 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:42:42.729 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:42:52.903 [Thread-23] INFO  Auto-routing was completed in 10.17 seconds.
+2026-07-21 22:42:53.008 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:43:24.250 [Thread-23] INFO  Route optimization was completed in 31.24 seconds and it improved the design by ~50.37%.
+2026-07-21 22:43:24.260 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w175_c300.ses'...
+2026-07-21 22:43:27.981 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:43:28.107 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:43:29.164 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w150_c300.dsn'...
+2026-07-21 22:43:29.473 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:43:50.892 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:43:59.092 [Thread-23] INFO  Auto-routing was completed in 8.20 seconds.
+2026-07-21 22:43:59.195 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:44:48.589 [Thread-23] INFO  Route optimization was completed in 49.39 seconds and it improved the design by ~50.41%.
+2026-07-21 22:44:48.610 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w150_c300.ses'...
+2026-07-21 22:44:52.307 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:44:52.440 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:44:53.491 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w125_c300.dsn'...
+2026-07-21 22:44:53.797 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:44:58.642 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:45:09.378 [Thread-23] INFO  Auto-routing was completed in 10.74 seconds.
+2026-07-21 22:45:09.494 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:45:50.973 [Thread-23] INFO  Route optimization was completed in 41.48 seconds and it improved the design by ~50.34%.
+2026-07-21 22:45:50.994 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w125_c300.ses'...
+2026-07-21 22:45:54.840 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:45:54.976 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:45:56.010 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w100_c300.dsn'...
+2026-07-21 22:45:56.234 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:46:00.925 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:46:18.297 [Thread-23] INFO  Auto-routing was completed in 17.37 seconds.
+2026-07-21 22:46:18.412 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:47:04.142 [Thread-23] INFO  Route optimization was completed in 45.73 seconds and it improved the design by ~50.64%.
+2026-07-21 22:47:04.152 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route3\w100_c300.ses'...
+2026-07-21 22:48:31.449 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:48:31.568 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:48:32.601 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route4\w200_c300.dsn'...
+2026-07-21 22:48:32.940 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:48:36.600 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:48:43.902 [Thread-23] INFO  Auto-routing was completed in 7.29 seconds.
+2026-07-21 22:48:44.018 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:49:19.112 [Thread-23] INFO  Route optimization was completed in 35.09 seconds and it improved the design by ~50.54%.
+2026-07-21 22:49:19.129 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_connector_relayout_route4\w200_c300.ses'...
+2026-07-21 22:50:32.994 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:50:33.123 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:50:34.166 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_160\w200_c300.dsn'...
+2026-07-21 22:50:34.536 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:50:38.632 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:51:21.128 [Thread-23] WARN  There were only 16.85 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:51:32.915 [Thread-23] WARN  There were only 13.85 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:51:44.886 [Thread-23] WARN  There were only 12.88 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:51:56.771 [Thread-23] WARN  There were only 12.49 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 22:52:00.734 [Thread-23] INFO  Auto-routing was completed in 1 minute(s) 22.10 seconds.
+2026-07-21 22:52:00.837 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:52:03.756 [Thread-23] INFO  Route optimization was completed in 2.92 seconds.
+2026-07-21 22:52:03.768 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_160\w200_c300.ses'...
+2026-07-21 22:52:41.311 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:52:41.457 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:52:42.508 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_160_widths\w175_c300.dsn'...
+2026-07-21 22:52:42.927 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:52:47.104 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:52:53.653 [Thread-23] INFO  Auto-routing was completed in 6.55 seconds.
+2026-07-21 22:52:53.769 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:53:24.878 [Thread-23] INFO  Route optimization was completed in 31.11 seconds and it improved the design by ~50.35%.
+2026-07-21 22:53:24.894 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_max3485_160_widths\w175_c300.ses'...
+2026-07-21 22:54:46.338 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:54:46.444 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:54:47.483 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w200_c300.dsn'...
+2026-07-21 22:54:47.862 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:54:53.217 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:55:00.104 [Thread-23] INFO  Auto-routing was completed in 6.89 seconds.
+2026-07-21 22:55:00.211 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:57:10.939 [Thread-23] INFO  Route optimization was completed in 2 minute(s) 10.73 seconds and it improved the design by ~50.29%.
+2026-07-21 22:57:10.956 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w200_c300.ses'...
+2026-07-21 22:57:14.813 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:57:14.940 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:57:16.006 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w175_c300.dsn'...
+2026-07-21 22:57:16.358 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:57:20.134 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 22:57:32.037 [Thread-23] INFO  Auto-routing was completed in 11.90 seconds.
+2026-07-21 22:57:32.144 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 22:59:48.332 [Thread-23] INFO  Route optimization was completed in 2 minute(s) 16.19 seconds and it improved the design by ~50.39%.
+2026-07-21 22:59:48.342 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w175_c300.ses'...
+2026-07-21 22:59:51.373 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 22:59:51.467 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 22:59:52.499 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w150_c300.dsn'...
+2026-07-21 22:59:52.803 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 22:59:57.851 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:00:10.209 [Thread-23] INFO  Auto-routing was completed in 12.36 seconds.
+2026-07-21 23:00:10.319 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:00:13.188 [Thread-23] INFO  Route optimization was completed in 2.87 seconds.
+2026-07-21 23:00:13.207 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w150_c300.ses'...
+2026-07-21 23:00:17.291 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:00:17.425 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:00:18.473 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w125_c300.dsn'...
+2026-07-21 23:00:18.702 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:00:22.075 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:00:35.529 [Thread-23] INFO  Auto-routing was completed in 13.45 seconds.
+2026-07-21 23:00:35.643 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:01:28.997 [Thread-23] INFO  Route optimization was completed in 53.35 seconds and it improved the design by ~50.59%.
+2026-07-21 23:01:29.006 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors\w125_c300.ses'...
+2026-07-21 23:03:52.819 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:03:52.997 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:03:54.045 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors_shifted\w200_c300.dsn'...
+2026-07-21 23:03:54.409 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:03:58.895 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:04:08.373 [Thread-23] WARN  There were only 17.10 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:04:10.869 [Thread-23] WARN  There were only 11.05 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:04:13.153 [Thread-23] WARN  There were only 10.18 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:04:15.504 [Thread-23] WARN  There were only 10.00 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:04:17.268 [Thread-23] INFO  Auto-routing was completed in 18.37 seconds.
+2026-07-21 23:04:17.372 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:04:19.271 [Thread-23] INFO  Route optimization was completed in 1.90 seconds.
+2026-07-21 23:04:19.289 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors_shifted\w200_c300.ses'...
+2026-07-21 23:04:22.186 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:04:22.273 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:04:23.342 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors_shifted\w175_c300.dsn'...
+2026-07-21 23:04:23.660 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:04:26.158 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:04:35.106 [Thread-23] INFO  Auto-routing was completed in 8.95 seconds.
+2026-07-21 23:04:35.209 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:05:20.220 [Thread-23] INFO  Route optimization was completed in 45.00 seconds and it improved the design by ~50.36%.
+2026-07-21 23:05:20.231 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_back_to_back_connectors_shifted\w175_c300.ses'...
+2026-07-21 23:23:28.093 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:23:28.282 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:23:29.369 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w200_c300.dsn'...
+2026-07-21 23:23:30.815 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:23:33.551 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:23:46.009 [Thread-23] WARN  There were only 12.80 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:23:49.845 [Thread-23] WARN  There were only 5.28 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:23:54.316 [Thread-23] WARN  There were only 3.28 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:23:58.491 [Thread-23] WARN  There were only 2.48 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:24:01.359 [Thread-23] INFO  Auto-routing was completed in 27.81 seconds.
+2026-07-21 23:24:01.476 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:24:03.492 [Thread-23] INFO  Route optimization was completed in 2.02 seconds.
+2026-07-21 23:24:03.502 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w200_c300.ses'...
+2026-07-21 23:24:06.329 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:24:06.410 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:24:07.442 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w175_c300.dsn'...
+2026-07-21 23:24:07.740 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:24:11.777 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:24:23.564 [Thread-23] WARN  There were only 18.15 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:24:27.499 [Thread-23] WARN  There were only 16.43 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:24:31.237 [Thread-23] WARN  There were only 16.00 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:24:35.024 [Thread-23] WARN  There were only 16.00 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:24:37.469 [Thread-23] INFO  Auto-routing was completed in 25.69 seconds.
+2026-07-21 23:24:37.585 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:24:39.669 [Thread-23] INFO  Route optimization was completed in 2.08 seconds.
+2026-07-21 23:24:39.690 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w175_c300.ses'...
+2026-07-21 23:24:42.722 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:24:42.825 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:24:43.872 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w150_c300.dsn'...
+2026-07-21 23:24:44.235 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:24:47.204 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:24:56.700 [Thread-23] WARN  There were only 12.05 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:24:59.158 [Thread-23] WARN  There were only 4.53 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:25:01.625 [Thread-23] WARN  There were only 2.48 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:25:03.944 [Thread-23] WARN  There were only 2.11 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:25:05.910 [Thread-23] INFO  Auto-routing was completed in 18.70 seconds.
+2026-07-21 23:25:06.020 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:25:07.960 [Thread-23] INFO  Route optimization was completed in 1.94 seconds.
+2026-07-21 23:25:07.966 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w150_c300.ses'...
+2026-07-21 23:25:10.807 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:25:10.902 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:25:11.947 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w125_c300.dsn'...
+2026-07-21 23:25:12.189 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:25:33.508 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:25:46.960 [Thread-23] WARN  There were only 16.50 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:25:53.172 [Thread-23] WARN  There were only 9.45 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:25:59.107 [Thread-23] WARN  There were only 7.30 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:26:05.109 [Thread-23] WARN  There were only 6.11 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:26:09.499 [Thread-23] INFO  Auto-routing was completed in 35.99 seconds.
+2026-07-21 23:26:09.608 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:26:11.444 [Thread-23] INFO  Route optimization was completed in 1.83 seconds.
+2026-07-21 23:26:11.462 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w125_c300.ses'...
+2026-07-21 23:26:14.199 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:26:14.299 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:26:15.328 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w100_c300.dsn'...
+2026-07-21 23:26:15.670 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:26:19.815 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:26:32.640 [Thread-23] WARN  There were only 16.00 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:26:36.934 [Thread-23] WARN  There were only 7.60 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:26:41.270 [Thread-23] WARN  There were only 5.02 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:26:45.753 [Thread-23] WARN  There were only 4.33 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:26:48.809 [Thread-23] INFO  Auto-routing was completed in 28.99 seconds.
+2026-07-21 23:26:48.920 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:26:50.755 [Thread-23] INFO  Route optimization was completed in 1.83 seconds.
+2026-07-21 23:26:50.769 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_reroute\w100_c300.ses'...
+2026-07-21 23:27:45.939 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:27:46.104 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:27:47.136 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_adjusted_reroute\w200_c300.dsn'...
+2026-07-21 23:27:47.461 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:27:51.111 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:27:58.895 [Thread-23] INFO  Auto-routing was completed in 7.78 seconds.
+2026-07-21 23:27:59.005 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:28:01.023 [Thread-23] INFO  Route optimization was completed in 2.02 seconds.
+2026-07-21 23:28:01.034 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_adjusted_reroute\w200_c300.ses'...
+2026-07-21 23:28:03.814 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:28:03.891 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:28:04.926 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_adjusted_reroute\w175_c300.dsn'...
+2026-07-21 23:28:05.154 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:28:08.725 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:28:15.464 [Thread-23] WARN  There were only 15.15 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:28:16.444 [Thread-23] WARN  There were only 9.18 changes in the last 40 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:28:17.404 [Thread-23] WARN  There were only 8.17 changes in the last 60 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:28:18.279 [Thread-23] WARN  There were only 8.00 changes in the last 80 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-07-21 23:28:18.928 [Thread-23] INFO  Auto-routing was completed in 10.20 seconds.
+2026-07-21 23:28:19.044 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:28:21.029 [Thread-23] INFO  Route optimization was completed in 1.98 seconds.
+2026-07-21 23:28:21.036 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_adjusted_reroute\w175_c300.ses'...
+2026-07-21 23:28:24.082 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:28:24.190 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:28:25.230 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_adjusted_reroute\w150_c300.dsn'...
+2026-07-21 23:28:25.466 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:28:28.116 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:28:34.642 [Thread-23] INFO  Auto-routing was completed in 6.53 seconds.
+2026-07-21 23:28:34.748 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:29:25.377 [Thread-23] INFO  Route optimization was completed in 50.63 seconds and it improved the design by ~50.64%.
+2026-07-21 23:29:25.385 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_user_moved_adjusted_reroute\w150_c300.ses'...
+2026-07-21 23:40:42.431 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:40:42.632 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:40:43.717 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_noise_caps.dsn'...
+2026-07-21 23:40:44.177 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:40:44.263 [main] WARN  DsnFile.read: the input file is not in a Specctra DSN file format. It must be a text file starting with the '(pcb' character array.
+2026-07-21 23:41:20.322 [main] WARN  Couldn't create window frame
+2026-07-21 23:41:33.137 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-07-21 23:41:33.242 [main] INFO  Settings were loaded from freerouting.json
+2026-07-21 23:41:34.328 [main] INFO  Opening 'C:\Users\xpgGr\AppData\Local\Temp\pacis_noise_caps.dsn'...
+2026-07-21 23:41:34.683 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.2.4
+2026-07-21 23:41:37.761 [Thread-23] INFO  Starting auto-routing...
+2026-07-21 23:41:38.170 [Thread-23] INFO  Auto-routing was completed in 0.41 seconds.
+2026-07-21 23:41:38.293 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-07-21 23:41:38.884 [Thread-23] INFO  Route optimization was completed in 0.59 seconds and it improved the design by ~49.97%.
+2026-07-21 23:41:38.899 [Thread-23] INFO  Saving 'C:\Users\xpgGr\AppData\Local\Temp\pacis_noise_caps.ses'...
